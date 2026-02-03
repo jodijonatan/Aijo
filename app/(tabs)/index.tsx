@@ -125,7 +125,7 @@ const styles = StyleSheet.create({
     flex: 1,
     backgroundColor: "#fff",
     // Menghindari jam di Android
-    paddingTop: Platform.OS === "android" ? 5 : 0,
+    paddingTop: Platform.OS === "android" ? StatusBar.currentHeight : 0,
   },
   flex1: {
     flex: 1,
