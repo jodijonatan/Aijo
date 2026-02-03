@@ -1,50 +1,117 @@
-# Welcome to your Expo app 👋
+# AIJO
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+AIJO is an innovative AI-powered chat application built with Expo and React Native. It leverages the Meta-Llama-3-8B-Instruct model from Hugging Face to provide intelligent conversational experiences across mobile and web platforms.
 
-## Get started
+## Features
 
-1. Install dependencies
+- **AI-Powered Conversations**: Engage in natural language chats with an advanced AI model.
+- **Cross-Platform Support**: Runs seamlessly on iOS, Android, and web using Expo.
+- **Modern UI Components**: Includes custom chat bubble components for an intuitive user interface.
+- **File-Based Routing**: Utilizes Expo Router for efficient navigation and tab-based structure.
+- **Real-Time Interactions**: Asynchronous communication with Hugging Face API for responsive AI responses.
+
+## Technologies Used
+
+- **Framework**: Expo SDK (~54.0.33)
+- **Language**: TypeScript
+- **UI Library**: React Native (0.81.5)
+- **Navigation**: Expo Router (~6.0.23) with React Navigation
+- **AI Integration**: Hugging Face API (Meta-Llama-3-8B-Instruct model)
+- **State Management**: React hooks and AsyncStorage for data persistence
+- **Styling**: Expo Vector Icons, custom components
+- **Development Tools**: ESLint, TypeScript compiler
+
+## Prerequisites
+
+Before running this project, ensure you have the following installed:
+
+- Node.js (version 18 or higher)
+- npm or yarn
+- Expo CLI (`npm install -g @expo/cli`)
+- A Hugging Face account with an API token
+
+## Installation
+
+1. **Clone the repository**:
+
+   ```bash
+   git clone https://github.com/jodijonatan/Aijo.git
+   cd Aijo
+   ```
+
+2. **Install dependencies**:
 
    ```bash
    npm install
    ```
 
-2. Start the app
-
-   ```bash
-   npx expo start
+3. **Set up environment variables**:
+   Create a `.env` file in the root directory and add your Hugging Face API token:
+   ```
+   EXPO_PUBLIC_HF_TOKEN=your_hugging_face_token_here
    ```
 
-In the output, you'll find options to open the app in a
+## Usage
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1. **Start the development server**:
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+   ```bash
+   npm start
+   ```
 
-## Get a fresh project
+2. **Run on specific platforms**:
+   - Android: `npm run android`
+   - iOS: `npm run ios`
+   - Web: `npm run web`
 
-When you're ready, run:
+3. **Open in Expo Go**:
+   Scan the QR code displayed in the terminal with the Expo Go app on your mobile device.
 
-```bash
-npm run reset-project
+## Configuration
+
+- **Hugging Face Token**: Obtain your token from [Hugging Face](https://huggingface.co/settings/tokens) and set it in the `.env` file as `EXPO_PUBLIC_HF_TOKEN`.
+- **App Settings**: Modify `app.json` for app-specific configurations like icons, splash screens, and platform-specific settings.
+
+## Project Structure
+
+```
+aijo/
+├── app/                    # Main application code (file-based routing)
+│   └── (tabs)/            # Tab-based navigation
+├── assets/                # Static assets (images, icons)
+├── components/            # Reusable React components
+│   └── ChatBubble.js     # Chat bubble component
+├── services/              # API services and utilities
+│   └── ai.js             # Hugging Face AI integration
+├── app.json               # Expo app configuration
+├── package.json           # Dependencies and scripts
+└── tsconfig.json          # TypeScript configuration
 ```
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+## Contributing
 
-## Learn more
+We welcome contributions to AIJO! Please follow these steps:
 
-To learn more about developing your project with Expo, look at the following resources:
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+## License
 
-## Join the community
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-Join our community of developers creating universal apps.
+## Acknowledgments
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+- [Expo](https://expo.dev) for the excellent React Native framework
+- [Hugging Face](https://huggingface.co) for providing powerful AI models
+- [Meta](https://ai.meta.com/llama/) for the Llama language models
+
+## Contact
+
+For questions or support, please open an issue on GitHub or contact the development team.
+
+---
+
+Built with ❤️ using Expo and React Native
